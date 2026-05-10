@@ -1,5 +1,12 @@
 # TIC
 
+> [!WARNING]
+> This module is deprecated.
+>
+> The project has moved to:
+>
+> **https://github.com/ams-soft/tic**
+
 ```
 ┌─┴─┴─┴─┴─┴─┴─┴─┴─┐
 🭲○  ♦ AMS TIC ♦   🭲

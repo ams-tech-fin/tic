@@ -1,3 +1,4 @@
+// Deprecated: use github.com/ams-soft/tic instead.
 module github.com/ams-tech-fin/tic
 
 go 1.25
